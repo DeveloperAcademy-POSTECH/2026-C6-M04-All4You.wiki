@@ -56,7 +56,7 @@ ex) [ftyle/#3] 온보딩 UI 구현
 
 # Merge 💨
 
-- 3명만 approve 하면 바로 머지 때려주세요.
+- 2명이 approve 하면 바로 머지 때려주세요.
     - PR 올린 본인이 merge 하기!
 
 # Code Review 💖
