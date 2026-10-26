@@ -14,7 +14,7 @@ ex) [style] 온보딩 UI 구현
 ```markdown
 종류/이슈번호(닉네임)
 
-ex) feat/#3(Ganni)
+ex) feat/#3-Ganni
 ```
 
 - 브랜치 종류는 소문자로 만듭니다.
