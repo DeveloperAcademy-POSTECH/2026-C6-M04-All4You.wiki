@@ -47,7 +47,7 @@ ex) style: 로그인 버튼 컴포넌트 구현
 ```markdown
 [종류/#이슈번호] 내용
 
-ex) [ftyle/#3] 온보딩 UI 구현
+ex) [style/#3] 온보딩 UI 구현
 ```
 
 - Pull Request 제목은 Issue의 제목과 동일하게 작성합니다.
