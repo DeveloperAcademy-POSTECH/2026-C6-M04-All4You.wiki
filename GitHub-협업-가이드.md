@@ -45,7 +45,7 @@ ex) style: 로그인 버튼 컴포넌트 구현
 # Pull Request 📢
 
 ```markdown
-[종류/#이슈번호] 내용
+[종류] 내용
 
 ex) [style/#3] 온보딩 UI 구현
 ```
